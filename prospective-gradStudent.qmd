@@ -97,6 +97,13 @@ For instance, if your primary research interests are in any of the following dom
 - trauma
 - treatment/intervention
 
+In general, my lab emphasizes [learning by doing](expectations-gradStudent.qmd#sec-training) rather than coursework.
+Thus, additional coursework beyond the required coursework is not something I generally encourage.
+Relatedly, the following concentrations/"Major Areas of Study" in our program (and their additional coursework/training required) would *not* be a good fit for students in my lab:
+
+- clinical neuropsychology
+- clinical health psychology
+
 Different labs have different structures.
 In some labs, graduate students conduct separate independent research projects.
 My lab has a different structure.
