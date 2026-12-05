@@ -501,7 +501,7 @@ Remember that all of us are "new" at various points in our careers.
 Imposter syndrome is normal; I encourage you to adopt a growth mindset.
 You are meant to be here!
 Failure is common in academia.
-Take a look at the [CV of Failures](https://www.uni-goettingen.de/de/document/download/bed2706fd34e29822004dbe29cd00bb5.pdf/Johannes_Haushofer_CV_of_Failures%5b1%5d.pdf) (archived at <https://perma.cc/6UFR-ZBV4>).
+Take a look at the [CV of Failures](https://johanneshaushofer.com/Johannes_Haushofer_CV_of_Failures.pdf) (archived at <https://perma.cc/3SNB-WT9E>).
 Persistence pays off.
 I have found it helpful to have a ["feelgood" email folder](https://blogs.scientificamerican.com/guest-blog/the-awesomest-7-year-postdoc-or-how-i-learned-to-stop-worrying-and-love-the-tenure-track-faculty-life/) (archived at <https://perma.cc/C3CB-25LU>) that I can refer back to when things are difficult.
 
@@ -597,22 +597,22 @@ As we have discussed, my expectation is that you will be engaged in research act
 |                | Research                                                                 |
 | Year 2: Spring | Breadth/BBIP Course                                                      |
 |                | Breadth Course                                                           |
-|                | Therapy practicum                                                        |
+|                | Therapy Practicum                                                        |
 |                | Research                                                                 |
 | Year 3: Summer | Therapy Practicum                                                        |
 | Year 3: Fall   | Breadth Course                                                           |
 |                | Research                                                                 |
-|                | Therapy practicum                                                        |
+|                | Therapy Practicum                                                        |
 | Year 3: Spring | Breadth Course                                                           |
 |                | Research                                                                 |
-|                | Therapy practicum                                                        |
+|                | Therapy Practicum                                                        |
 | Year 4: Summer | Therapy Practicum                                                        |
 | Year 4: Fall   | Breadth Course (if needed)                                               |
 |                | Research                                                                 |
-|                | Therapy practicum                                                        |
+|                | Therapy Practicum                                                        |
 | Year 4: Spring | Breadth Course (if needed)                                               |
 |                | Research                                                                 |
-|                | Therapy practicum                                                        |
+|                | Therapy Practicum                                                        |
 | Year 5: Summer | Therapy Practicum                                                        |
 | Year 5: Fall   | Dissertation Research                                                    |
 |                | Therapy/External Practicum                                               |
