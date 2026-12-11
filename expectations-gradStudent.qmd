@@ -530,49 +530,48 @@ Please download, sign, and email the below document to Dr. Petersen prior to you
 
 ### Research Timeline {#sec-timeline-research}
 
-| **Semester**   | **Research Task Goal(s)**                                                    |
-|----------------|------------------------------------------------------------------------------|
-| Year 1: Fall   | Form Research Advisory Committee (RAC)                                       |
-|                | Select topic for 1st-year project                                            |
-|                | Background readings on topic and quantitative methods                        |
-|                | Begin writing literature review for 1st-year project                         |
-|                | RAC Meeting                                                                  |
-| Year 1: Spring | Complete literature review for 1st year project                              |
-|                | Begin methods and data analysis for 1st-year project                         |
-|                | RAC Meeting                                                                  |
-| Year 2: Summer | Complete analysis for 1st-year project                                       |
-|                | Write-up results and discussion section for 1st-year project                 |
-| Year 2: Fall   | 1st year project written document due (Monday after Thanksgiving)            |
-|                | RAC Meeting                                                                  |
-| Year 2: Spring | 1st-year project presentation to department                                  |
-|                | Submit 1st-year project for publication                                      |
-|                | Begin formulating comprehensive paper topic                                  |
-|                | RAC Meeting                                                                  |
-|                | Form comprehensive exam committee                                            |
-| Year 3: Summer | Flesh out comprehensive paper topic                                          |
-|                | Write comprehensive paper proposal                                           |
-| Year 3: Fall   | Comprehensive paper proposal meeting                                         |
-|                | Write comprehensive paper                                                    |
-| Year 3: Spring | Turn in comprehensive paper draft 1 (second Monday in February)              |
-|                | Receive feedback from committee (3 week turn-around)                         |
-|                | Revise and resubmit comprehensive paper (Monday before last week of classes) |
-|                | Final comprehensive exam committee meeting with oral defense                 |
-| Year 4: Summer | Begin work on dissertation prospectus                                        |
-| Year 4: Fall   | Form dissertation committee                                                  |
-|                | Continue writing dissertation prospectus                                     |
-| Year 4: Spring | Complete dissertation prospectus                                             |
-|                | Defend dissertation prospectus (by spring break)                             |
-|                | Begin dissertation research                                                  |
-| Year 5: Summer | Dissertation research                                                        |
-| Year 5: Fall   | Dissertation research                                                        |
-|                | Apply for internship                                                         |
-| Year 5: Spring | Dissertation research                                                        |
-|                | Interview for internship                                                     |
-|                | Defend dissertation                                                          |
-| Year 6: Summer | [Clinical students: Begin Internship]                                        |
-| Year 6: Fall   | [Clinical students: Internship]                                              |
-| Year 6: Spring | [Clinical students: Internship]                                              |
-| Year 7: Summer | Graduate with Ph.D.!                                                         |
+| **Semester**   | **Research Task Goal(s)**                                                     |
+|----------------|-------------------------------------------------------------------------------|
+| Year 1: Fall   | Form Research Advisory Committee (RAC)                                        |
+|                | Select topic for 1st-year project                                             |
+|                | Background readings on topic and quantitative methods                         |
+|                | Begin writing literature review for 1st-year project                          |
+|                | RAC Meeting                                                                   |
+| Year 1: Spring | Complete literature review for 1st year project                               |
+|                | Begin methods and data analysis for 1st-year project                          |
+|                | RAC Meeting                                                                   |
+| Year 2: Summer | Complete analysis for 1st-year project                                        |
+|                | Write-up results and discussion section for 1st-year project                  |
+| Year 2: Fall   | 1st year project written document due (Monday after Thanksgiving)             |
+|                | RAC Meeting                                                                   |
+| Year 2: Spring | 1st-year project presentation to department                                   |
+|                | Submit 1st-year project for publication                                       |
+|                | RAC Meeting                                                                   |
+|                | Formulate comprehensive paper topic                                           |
+|                | Form comprehensive exam committee                                             |
+|                | Comprehensive paper proposal meeting                                          |
+| Year 3: Summer | Write comprehensive paper proposal                                            |
+| Year 3: Fall   | Turn in comprehensive paper draft 1 (by October 1)                            |
+|                | Receive feedback from committee (3 week turn-around)                          |
+|                | Revise and resubmit comprehensive paper (if revisions required)               |
+|                | Turn in comprehensive paper draft 2 (by January 1, if revisions required)     |
+| Year 3: Spring | Final comprehensive exam committee meeting with oral defense (by February 15) |
+| Year 4: Summer | Begin work on dissertation prospectus                                         |
+| Year 4: Fall   | Form dissertation committee                                                   |
+|                | Continue writing dissertation prospectus                                      |
+| Year 4: Spring | Complete dissertation prospectus                                              |
+|                | Defend dissertation prospectus (by spring break)                              |
+|                | Begin dissertation research                                                   |
+| Year 5: Summer | Dissertation research                                                         |
+| Year 5: Fall   | Dissertation research                                                         |
+|                | Apply for internship                                                          |
+| Year 5: Spring | Dissertation research                                                         |
+|                | Interview for internship                                                      |
+|                | Defend dissertation                                                           |
+| Year 6: Summer | [Clinical students: Begin Internship]                                         |
+| Year 6: Fall   | [Clinical students: Internship]                                               |
+| Year 6: Spring | [Clinical students: Internship]                                               |
+| Year 7: Summer | Graduate with Ph.D.!                                                          |
 
 These are guideposts toward completing program requirements within a 5-year timeframe.
 The year of clinical internship is only for students in the Clinical Science area.
