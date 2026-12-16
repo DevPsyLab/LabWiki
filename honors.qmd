@@ -117,8 +117,8 @@ In conducting your Honors thesis, you are expected to obtain and use the followi
 <https://www.amazon.com/Writing-Empirical-Research-Reports-Behavioral/dp/1936523361>
 1. "Publication Manual of the American Psychological Association", 7th Edition\
 <https://www.amazon.com/Publication-Manual-American-Psychological-Association/dp/143383216X>
-1. "Discovering Statistics using SPSS", 5th Edition (Andy Field)\
-<https://www.amazon.com/Discovering-Statistics-Using-IBM-SPSS/dp/1526436566>
+1. "Discovering Statistics Using IBM SPSS Statistics", 6th Edition (Andy Field)\
+<https://www.amazon.com/Discovering-Statistics-Using-IBM-SPSS/dp/1529630002>
 1. EndNote or Zotero—software for organizing your articles and for writing your References section\
 <https://its.uiowa.edu/endnote>\
 <https://www.zotero.org>
