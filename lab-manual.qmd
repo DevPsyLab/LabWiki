@@ -179,6 +179,9 @@ Keep in mind that some courses differ in the way that they are graded.
 - Students receive a **letter grade** (see the section on [Honors Credit](#sec-honorsCredit)) for `PSY:4990`, `HONR:3994`, `PSY:3995`, and `PSY:3999`. 
 - Students receive a **Pass/Fail grade** for `PSY:3994`.
 
+<Mark>**NOTE**: Students should not enroll in more than 3 credit hours for lab unless given explicit permission by Dr. Petersen.
+The amount of work that RAs do in lab equates to 3 credit hours of work.</Mark>
+
 There are several advantages to registering for course credit:
 
 - Your participation in lab will be included on your transcript, which can look good when you apply to graduate/professional school and jobs
